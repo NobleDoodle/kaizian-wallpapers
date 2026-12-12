@@ -8,13 +8,13 @@ Started from [omacom/omarchy-themes-backgrounds](https://github.com/omacom/omarc
 
 ## Image requirements
 
-- **Maximum size:** 6144 px on the long edge (6K, such as `6144x3456` for 16:9). Qt6's WebP decoder expands full native pixels before scaling, so larger files spike shell memory and decode latency.
-- **Format:** single-frame WebP (`.webp`) for new additions. Existing `.jpg` stills stay as-is unless replaced. CI checks that every file matches its extension, decodes cleanly, has one frame, and stays within 6144 px.
+- **Maximum size:** 5120 px on the long edge (5K, such as `5120x2880` for 16:9): native on a 5K panel, and Qt6's WebP decoder expands full native pixels before scaling, so larger files spike shell memory and decode latency.
+- **Format:** single-frame WebP (`.webp`): photographs lossy at q80 with sharp YUV, low-color illustrations and the gradient stills AGENTS.md lists lossless (or at their listed quality). A `.jpg` stays only where WebP at q80 would not be smaller. CI checks that every file matches its extension, decodes cleanly, has one frame, and stays within 5120 px.
 - **Color and quality:** downscale photographs in linear RGB with Lanczos3, then encode with `cwebp -m 6 -sharp_yuv` (`-sharp_yuv` preserves saturated RGB edges on high-DPI displays). Preserve embedded RGB ICC profiles (such as Display P3 or sRGB) with `webpmux -set icc`. Keep lossless low-color (<= 256 colors) illustrations palette-preserved and lossless (`-lossless -z 9`).
 
 ## Preparing and checking backgrounds
 
-Install ImageMagick and the WebP CLI tools (`webp` on Debian). Run `.github/scripts/prepare` on any new or updated image over 6144 px, then run `.github/scripts/check` before opening a pull request:
+Install ImageMagick and the WebP CLI tools (`webp` on Debian). Run `.github/scripts/prepare` on any new or updated image, then run `.github/scripts/check` before opening a pull request:
 
 ```bash
 .github/scripts/prepare <theme>/<file>.webp

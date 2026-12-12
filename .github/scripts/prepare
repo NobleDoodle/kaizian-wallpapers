@@ -1,16 +1,28 @@
 #!/usr/bin/env bash
-# Prepare one or more background stills for omarchy-themes-backgrounds.
-# Caps images to 6144px on the long edge (6K) using linear-light Lanczos3
-# downscaling for photographs and palette-preserving lossless WebP for
-# lossless low-color (<=256 colors) illustrations. Preserves alpha channels
-# and RGB ICC profiles (such as Display P3 or sRGB).
+# Prepare one or more background stills for Kaizian's wallpapers.
+# Caps images to 5120px on the long edge (5K) using linear-light Lanczos3
+# downscaling for photographs, encoded as WebP at q80 with sharp YUV, and
+# palette-preserving lossless WebP for lossless low-color (<=256 colors)
+# illustrations. Preserves alpha channels and RGB ICC profiles (such as
+# Display P3 or sRGB).
 #
 # Usage: .github/scripts/prepare <image> [image ...]
+#
+# Environment:
+#   PREPARE_MAX_EDGE   the long-edge cap (default 5120)
+#   PREPARE_QUALITY    the WebP quality for photographs (default 80)
+#   PREPARE_REENCODE=1 also re-encode stills already within the cap; such a still is replaced
+#                      (or a JPEG/PNG gets its .webp) only when the result is smaller. The
+#                      stills AGENTS.md protects are always left alone.
 
 set -euo pipefail
 
-MAX_EDGE=6144
-MIN_PSNR=42.0
+MAX_EDGE=${PREPARE_MAX_EDGE:-5120}
+QUALITY=${PREPARE_QUALITY:-80}
+REENCODE=${PREPARE_REENCODE:-0}
+# Gradient stills that band when encoded lossy (AGENTS.md): never re-encoded here; rebuild
+# them with .github/scripts/dither at their listed encoding.
+PROTECTED=" vantablack/1-twisted-stairs vantablack/2-layers-deep vantablack/3-layers-stacked white/3-white lupine/01-cherry-blossom-bokeh ristretto/3-industrial-moon catppuccin-latte/1-color-fade "
 
 (($# > 0)) || { echo "usage: .github/scripts/prepare <image> [image ...]" >&2; exit 1; }
 
@@ -72,7 +84,12 @@ for src in "$@"; do
   fi
 
   read -r w h <<<"$dims"
-  if (( w <= MAX_EDGE && h <= MAX_EDGE )); then
+  stem=${src%.*}; stem=${stem#./}; key=${stem#"${stem%/*/*}/"}
+  if [[ $PROTECTED == *" $key "* ]]; then
+    echo "skip $src (protected gradient still: rebuild with .github/scripts/dither)"
+    continue
+  fi
+  if (( w <= MAX_EDGE && h <= MAX_EDGE )) && [[ $REENCODE != 1 ]]; then
     echo "skip $src (${w}x${h} already <= ${MAX_EDGE}px)"
     continue
   fi
@@ -118,25 +135,16 @@ for src in "$@"; do
     mode="palette-lossless (${colors}c)"
     psnr="inf"
   else
-    # Photographs and gradients: downscale in linear light with Lanczos3,
-    # encode with gamma-aware sharp YUV, and step quality from 85 to 90 until
-    # PSNR reaches at least 42 dB against the 6K linear-light reference.
+    # Photographs: downscale in linear light with Lanczos3 to the cap and encode
+    # with gamma-aware sharp YUV at QUALITY (q80: no difference from the source
+    # at 100%, or side by side at 2x; see AGENTS.md). PSNR is reported against
+    # the linear-light reference at the new size.
     png_fmt="PNG24"
     (( has_alpha == 1 )) && png_fmt="PNG32"
     "${MAGICK[@]}" "$src" -auto-orient -colorspace RGB -filter Lanczos -resize "${MAX_EDGE}x${MAX_EDGE}>" -colorspace sRGB "${png_fmt}:$ref_png"
-    chosen_q=85
-    chosen_psnr=""
-    for q in 85 88 90; do
-      cwebp -quiet -q "$q" -m 6 -sharp_yuv -o "$out_webp" -- "$ref_png"
-      p=$(psnr_of "$ref_png" "$out_webp")
-      chosen_q=$q
-      chosen_psnr=$p
-      if awk -v p="$p" -v min="$MIN_PSNR" 'BEGIN{exit !(p == "inf" || p+0 >= min)}'; then
-        break
-      fi
-    done
-    mode="q${chosen_q}-m6-sharp_yuv"
-    psnr="$chosen_psnr"
+    cwebp -quiet -q "$QUALITY" -m 6 -sharp_yuv -o "$out_webp" -- "$ref_png"
+    mode="q${QUALITY}-m6-sharp_yuv"
+    psnr=$(psnr_of "$ref_png" "$out_webp")
   fi
 
   if (( has_rgb_icc == 1 )); then
@@ -146,6 +154,12 @@ for src in "$@"; do
 
   read -r nw nh <<<"$("${IDENTIFY[@]}" -ping -format "%w %h" -- "$out_webp")"
   new_sz=$(file_size "$out_webp")
+  # Within the cap, a re-encode must earn its place: kept only when smaller.
+  if (( w <= MAX_EDGE && h <= MAX_EDGE && new_sz >= orig_sz )); then
+    printf "keep %-40s %5dx%-4d (%6.1fK): %s would be %.1fK\n" "$src" "$w" "$h" \
+      "$(awk -v s="$orig_sz" 'BEGIN{print s/1024}')" "$mode" "$(awk -v s="$new_sz" 'BEGIN{print s/1024}')"
+    continue
+  fi
   if [[ $dst == "$src" ]]; then
     mv -- "$out_webp" "$dst"
   else
