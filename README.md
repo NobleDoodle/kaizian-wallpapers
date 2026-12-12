@@ -1,8 +1,10 @@
-# Omarchy theme backgrounds
+# Kaizian theme wallpapers
 
-This repository holds the background stills for built-in Omarchy themes. They ship in the `omarchy-themes-backgrounds` package, which installs `<theme>/<name>` to `/usr/share/omarchy/themes/<theme>/backgrounds/<name>`, beside each theme from [omacom/omarchy](https://github.com/omacom/omarchy).
+The wallpapers for [Kaizian](https://github.com/NobleDoodle/kaizian)'s built-in themes. Kaizian's image build downloads a tagged release and installs `<theme>/<name>` to `/usr/share/kaizian/themes/<theme>/backgrounds/<name>`.
 
-Backgrounds cycle in name order, so a leading number sets their position. For example, `tokyo-night/0-liftoff.webp` is Tokyo Night's first still. An intro from [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros) or a loop from [omarchy-themes-loops](https://github.com/omacom/omarchy-themes-loops) matches the still here with the same stem. A theme with no stills here gets a generated background from its palette. See `docs/theming.md` in [omacom/omarchy](https://github.com/omacom/omarchy) for how themes use backgrounds.
+Wallpapers cycle in name order, so a leading number sets their position: `tokyo-night/0-liftoff.webp` is Tokyo Night's first. A theme with no wallpapers here gets a generated background from its palette.
+
+Started from [omacom/omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) `v2026.12.01` (MIT; its history is kept here), without the wallpapers that carry Omarchy's logo or name and without the Anduril Bluechip theme.
 
 ## Image requirements
 
@@ -12,15 +14,15 @@ Backgrounds cycle in name order, so a leading number sets their position. For ex
 
 ## Preparing and checking backgrounds
 
-Install ImageMagick and the WebP CLI tools (`webp` on Ubuntu/Debian/Homebrew, `libwebp-utils` on Arch Linux). Run `.github/scripts/prepare` on any new or updated image over 6144 px, then run `.github/scripts/check` before opening a pull request:
+Install ImageMagick and the WebP CLI tools (`webp` on Debian). Run `.github/scripts/prepare` on any new or updated image over 6144 px, then run `.github/scripts/check` before opening a pull request:
 
 ```bash
 .github/scripts/prepare <theme>/<file>.webp
 .github/scripts/check
 ```
 
-CI runs `.github/scripts/check` on every pull request and push to `master`. Helper scripts live under `.github/scripts/` because the Arch `PKGBUILD` installs every `*/*` entry as a theme background.
+CI runs `.github/scripts/check` on every pull request and push to `main`. Helper scripts live under `.github/scripts/` because Kaizian's build installs every `*/*` entry as a theme background.
 
 ## Releasing
 
-Open a pull request here to add or change a background. Once it merges, cut a release tagged with the date: `vYYYY.MM.DD` (or `vYYYY.MM.DD.1` for a second release that day). [omacom/omarchy-pkgs](https://github.com/omacom/omarchy-pkgs) picks up the release and updates `omarchy-themes-backgrounds`.
+Tag a release with the date, `vYYYY.MM.DD` (or `vYYYY.MM.DD.1` for a second one that day), then update `BG_VER` and `BG_SHA` in Kaizian's `chroot/desktop.sh`.
