@@ -2,7 +2,7 @@
 
 The wallpapers for [Kaizian](https://github.com/NobleDoodle/kaizian)'s built-in themes. Kaizian's image build downloads a tagged release and installs `<theme>/<name>` to `/usr/share/kaizian/themes/<theme>/backgrounds/<name>`.
 
-Wallpapers cycle in name order, so a leading number sets their position: `tokyo-night/0-liftoff.webp` is Tokyo Night's first. A theme with no wallpapers here gets a generated background from its palette.
+Wallpapers cycle in name order, so a leading number sets their position: `everforest/1-misty-forest.webp` is Everforest's first. A theme with no wallpapers here gets a generated background from its palette.
 
 Sources and licenses are in [CREDITS.md](CREDITS.md).
 
