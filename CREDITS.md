@@ -17,3 +17,23 @@ Photographs by the artists below. Each was edited for Kaizian: color-graded to t
 | 7-nature-landscape.webp | [Nature Landscape](https://stocksnap.io/photo/nature-landscape-KNC1HLXHON) | Artur Rutkowski | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | 8-fog-from-above.webp | [Unsplash 89PFnHKg8HE](https://unsplash.com/photos/birds-view-of-tall-trees-covered-with-smokes-89PFnHKg8HE) | [John Towner](https://unsplash.com/@heytowner) | [Unsplash License](https://unsplash.com/license) |
 | 9-ferns-in-shade.webp | [Pexels 37113841](https://www.pexels.com/photo/sunlit-fern-leaves-in-a-shaded-forest-37113841/) | [eberhard grossgasteiger](https://www.pexels.com/@eberhardgross/) | [Pexels License](https://www.pexels.com/license/) |
+
+## ethereal
+
+Photographs by the artists below, and one telescope image. Each was edited for Kaizian: color-adjusted toward the Ethereal palette (hue, saturation and color balance), cropped to 16:9, and resized to 3840×2160 (`06-milky-way-ridge`, `09-lone-tree-dusk` and `11-milky-way-arch` were upscaled). The ESA/Webb credit line is given unaltered, as its license asks.
+
+| File | Image | Credit | License |
+|---|---|---|---|
+| 01-ocean-horizon.webp | [Unsplash iSASvVsJX50](https://unsplash.com/photos/starry-night-sky-over-a-dark-ocean-horizon-iSASvVsJX50) | [Sunny Young](https://unsplash.com/@sunnyyoung) | [Unsplash License](https://unsplash.com/license) |
+| 02-aegean-milky-way.webp | [Pexels 11738635](https://www.pexels.com/photo/milky-way-galax-over-aegean-sea-at-night-11738635/) | [Erhan Dayı](https://www.pexels.com/@moments/) | [Pexels License](https://www.pexels.com/license/) |
+| 03-ordesa-night.webp | [Pexels 20183987](https://www.pexels.com/photo/ordesa-night-if-you-like-my-work-consider-supporting-me-at-https-www-patreon-com-marekpiwnicki-20183987/) | [Marek Piwnicki](https://www.pexels.com/@marek-piwnicki-3907296/) | [Pexels License](https://www.pexels.com/license/) |
+| 04-rho-ophiuchi.webp | [weic2316a](https://esawebb.org/images/weic2316a/) | NASA, ESA, CSA, STScI, K. Pontoppidan (STScI), A. Pagan (STScI) | [CC BY 4.0](https://esawebb.org/copyright/) |
+| 05-violet-milky-way.webp | [Unsplash DQ_KYf1LF6E](https://unsplash.com/photos/silhouette-of-mountain-under-starry-night-DQ_KYf1LF6E) | [Tyler Clemmensen](https://unsplash.com/@tyler_clemmensen) | [Unsplash License](https://unsplash.com/license) |
+| 06-milky-way-ridge.webp | [Unsplash LhDWW8PhPoE](https://unsplash.com/photos/milky-way-over-dark-mountain-range-LhDWW8PhPoE) | [Cosmic Timetraveler](https://unsplash.com/@cosmictimetraveler) | [Unsplash License](https://unsplash.com/license) |
+| 07-desert-dusk.webp | [Pexels 2598081](https://www.pexels.com/photo/sea-bay-under-starry-sunset-sky-2598081/) | [Mo Eid](https://www.pexels.com/@mo-eid-1268975/) | [Pexels License](https://www.pexels.com/license/) |
+| 08-misty-tree.webp | [Unsplash 7lE0FoLjtno](https://unsplash.com/photos/a-foggy-field-with-trees-in-the-distance-7lE0FoLjtno) | [Sergey Pesterev](https://unsplash.com/@sickle) | [Unsplash License](https://unsplash.com/license) |
+| 09-lone-tree-dusk.webp | [Unsplash ABntyzG2zyc](https://unsplash.com/photos/a-tree-in-a-foggy-field-with-a-sunset-in-the-background-ABntyzG2zyc) | [John Cardamone](https://unsplash.com/@john_cardamone) | [Unsplash License](https://unsplash.com/license) |
+| 10-foggy-bridge.webp | [Pexels 14376357](https://www.pexels.com/photo/foggy-country-road-with-bridge-14376357/) | [Ruud Blok](https://www.pexels.com/@ruud-blok-21434595/) | [Pexels License](https://www.pexels.com/license/) |
+| 11-milky-way-arch.webp | [Unsplash IPCh5x1whiQ](https://unsplash.com/photos/milky-way-arching-over-a-rocky-mountain-path-IPCh5x1whiQ) | [Sebastian Knoll](https://unsplash.com/@skenb) | [Unsplash License](https://unsplash.com/license) |
+| 12-under-the-glow.webp | [Unsplash oMpAz-DN-9I](https://unsplash.com/photos/silhouette-photography-of-person-oMpAz-DN-9I) | [Greg Rakozy](https://unsplash.com/@grakozy) | [Unsplash License](https://unsplash.com/license) |
+| 13-stars-over-lake.webp | [Pexels 25953514](https://www.pexels.com/photo/stars-on-night-sky-over-lake-25953514/) | [Troy Olson](https://www.pexels.com/@city2forest/) | [Pexels License](https://www.pexels.com/license/) |
