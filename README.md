@@ -4,6 +4,8 @@ The wallpapers for [Kaizian](https://github.com/NobleDoodle/kaizian)'s built-in 
 
 Wallpapers cycle in name order, so a leading number sets their position: `tokyo-night/0-liftoff.webp` is Tokyo Night's first. A theme with no wallpapers here gets a generated background from its palette.
 
+Sources and licenses are in [CREDITS.md](CREDITS.md).
+
 Started from [omacom/omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) `v2026.12.01` (MIT; its history is kept here), without the wallpapers that carry Omarchy's logo or name and without the Anduril Bluechip theme.
 
 ## Image requirements
