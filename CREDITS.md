@@ -149,3 +149,16 @@ Photographs by the people below. Each was edited for Kaizian: oranges moved slig
 | 11-slot-canyon.webp | [Unsplash gSuP4HRahPk](https://unsplash.com/photos/orange-sandstone-slot-canyon-walls-gSuP4HRahPk) | [Matthew Kosloski](https://unsplash.com/@matthew) | [Unsplash License](https://unsplash.com/license) |
 | 12-abstract-paint.webp | [Unsplash tzik3vJoyWA](https://unsplash.com/photos/brown-and-black-abstract-painting-tzik3vJoyWA) | [Pawel Czerwinski](https://unsplash.com/@pawel_czerwinski) | [Unsplash License](https://unsplash.com/license) |
 | 13-orange-flowers.webp | [Unsplash ikgA8L0bhZw](https://unsplash.com/photos/close-up-of-orange-flowers-against-a-dark-background-ikgA8L0bhZw) | [Elly M](https://unsplash.com/@ellyendeavours) | [Unsplash License](https://unsplash.com/license) |
+
+## solitude
+
+Two paintings and four photographs. Each was edited for Kaizian: made monochrome on Solitude's slate-to-cream ramp (measured from the earlier wallpapers), cropped to 16:9, and resized to 3840×2160 (`01-shipping-clyde` was upscaled from 2750 px wide).
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-shipping-clyde.webp | [Shipping on the Clyde](https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Shipping_on_the_Clyde_%281881%29.jpg), 1881, oil on cardboard, Carmen Thyssen-Bornemisza Collection, on loan to the Museo Thyssen-Bornemisza, Madrid; via Wikimedia Commons | John Atkinson Grimshaw | Public domain |
+| 02-crescent-moon.webp | [Unsplash 3aV1e0Hqrws](https://unsplash.com/photos/crescent-moon-over-rocky-mountains-at-night-3aV1e0Hqrws) | [Kumas Taverne](https://unsplash.com/@kumas_taverne) | [Unsplash License](https://unsplash.com/license) |
+| 03-isle-of-the-dead.webp | [Isle of the Dead](https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie,_Berlin%29.jpg) (third version), 1883, oil on panel, Alte Nationalgalerie, Berlin; Google Arts & Culture, via Wikimedia Commons | Arnold Böcklin | Public domain |
+| 04-ridge-in-mist.webp | [Unsplash DrL7iy0C8KM](https://unsplash.com/photos/white-clouds-over-green-mountain-DrL7iy0C8KM) | [Heike Trautmann](https://unsplash.com/@h_trautma) | [Unsplash License](https://unsplash.com/license) |
+| 05-milky-way-figure.webp | [Unsplash m_MdXo-axyg](https://unsplash.com/photos/silhouette-of-person-under-starry-sky-m_MdXo-axyg) | [Usukhbayar Gankhuyag](https://unsplash.com/@usukbayer) | [Unsplash License](https://unsplash.com/license) |
+| 06-peak-in-mist.webp | [Pexels 39296884](https://www.pexels.com/photo/misty-mountain-landscape-with-lush-green-hills-39296884/) | [Zaur Takhgiriev](https://www.pexels.com/@zkadoshi/) | [Pexels License](https://www.pexels.com/license/) |
