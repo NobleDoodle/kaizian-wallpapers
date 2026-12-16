@@ -70,3 +70,23 @@ Photographs by the people below. Each was edited for Kaizian: desaturated to neu
 | 07-fabric-curve.webp | [Unsplash 22dwFKq8hFk](https://unsplash.com/photos/a-black-and-white-photo-of-a-curved-object-22dwFKq8hFk) | [Voicu Apostol](https://unsplash.com/@cerpow) | [Unsplash License](https://unsplash.com/license) |
 | 08-stairwell.webp | [Unsplash Iq_CmtdN8L4](https://unsplash.com/photos/repeating-rectangular-stairwell-structure-Iq_CmtdN8L4) | [Lukáš Parničan](https://unsplash.com/@lukasparnican) | [Unsplash License](https://unsplash.com/license) |
 | 09-solar-eclipse.webp | [Unsplash 7YiZKj9A3DM](https://unsplash.com/photos/solar-eclipse-7YiZKj9A3DM) | [Mathew Schwartz](https://unsplash.com/@cadop) | [Unsplash License](https://unsplash.com/license) |
+
+## white
+
+Photographs by the people below. Each was edited for Kaizian: color removed to neutral grey, brightened and softened for a light theme, cropped to 16:9, and resized to 3840×2160 (`07-paper-facets` was upscaled from 2602 px wide).
+
+| File | Photo | Photographer | License |
+|---|---|---|---|
+| 01-tower.webp | [Unsplash FKqH1QhUqaw](https://unsplash.com/photos/architectural-photography-of-building-FKqH1QhUqaw) | [Julian Santa Ana](https://unsplash.com/@jul_xander) | [Unsplash License](https://unsplash.com/license) |
+| 02-railings-and-curves.webp | [Unsplash wDYQT8iKS-o](https://unsplash.com/photos/white-spiral-staircase-with-white-railings-wDYQT8iKS-o) | [Sebastien Gabriel](https://unsplash.com/@sgabriel) | [Unsplash License](https://unsplash.com/license) |
+| 03-white-ripples.webp | [Unsplash aTLPugMlP6I](https://unsplash.com/photos/a-person-skiing-down-a-snow-covered-slope-aTLPugMlP6I) | [Clark Wilson](https://unsplash.com/@clarkjenk) | [Unsplash License](https://unsplash.com/license) |
+| 04-round-spiral.webp | [Pexels 1597623](https://www.pexels.com/photo/round-white-digital-wallpaper-1597623/) | [Ethan Wu](https://www.pexels.com/@ethanwu/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-window-light.webp | [Pexels 5764081](https://www.pexels.com/photo/white-wall-with-sunlight-and-shadow-5764081/) | [Elle Hughes](https://www.pexels.com/@elletakesphotos/) | [Pexels License](https://www.pexels.com/license/) |
+| 06-concrete-stairs.webp | [Unsplash GnxEPL-wZFg](https://unsplash.com/photos/a-man-riding-a-skateboard-down-a-set-of-stairs-GnxEPL-wZFg) | [Daniel von Appen](https://unsplash.com/@daniel_von_appen) | [Unsplash License](https://unsplash.com/license) |
+| 07-paper-facets.webp | [Unsplash _JBKdviweXI](https://unsplash.com/photos/a-black-and-white-photo-of-a-wall-_JBKdviweXI) | [Shapelined](https://unsplash.com/@shapelined) | [Unsplash License](https://unsplash.com/license) |
+| 08-tree-in-snow.webp | [Unsplash Du41jIaI5Ww](https://unsplash.com/photos/withered-tree-surrounded-with-snow-during-daytime-Du41jIaI5Ww) | [Fabrice Villard](https://unsplash.com/@fabulu75) | [Unsplash License](https://unsplash.com/license) |
+| 09-snowy-hills.webp | [Unsplash gADxFp9ocwI](https://unsplash.com/photos/snow-covered-mountains-under-a-cloudy-winter-sky-gADxFp9ocwI) | [zhao sky](https://unsplash.com/@skybabyye) | [Unsplash License](https://unsplash.com/license) |
+| 10-salt-flat.webp | [Unsplash uxOzaTN3SYM](https://unsplash.com/photos/brown-mountain-near-body-of-water-during-daytime-uxOzaTN3SYM) | [Lisha Riabinina](https://unsplash.com/@weekendtripcreator) | [Unsplash License](https://unsplash.com/license) |
+| 11-cloth-folds.webp | [Unsplash pX-Jn5Vc62U](https://unsplash.com/photos/a-black-and-white-photo-of-a-white-cloth-pX-Jn5Vc62U) | [Sandra Filipe](https://unsplash.com/@sandra_filipe) | [Unsplash License](https://unsplash.com/license) |
+| 12-white-fronds.webp | [Unsplash Sw7f58YJbc0](https://unsplash.com/photos/closeup-photo-of-white-leaves-Sw7f58YJbc0) | [Evie S.](https://unsplash.com/@evieshaffer) | [Unsplash License](https://unsplash.com/license) |
+| 13-geese.webp | [Unsplash F38I984I-gI](https://unsplash.com/photos/low-angle-photography-of-flock-of-birds-flying-under-white-sky-during-daytime-F38I984I-gI) | [Jorgen Hendriksen](https://unsplash.com/@jor9en) | [Unsplash License](https://unsplash.com/license) |
