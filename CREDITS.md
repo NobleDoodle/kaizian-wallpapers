@@ -102,3 +102,17 @@ Photographs and images by the people below. Each was edited for Kaizian: lighten
 | 03-pastel-gradient.webp | [Pexels 7134981](https://www.pexels.com/photo/a-pastel-color-gradient-7134981/) | [Codioful (formerly Gradienta)](https://www.pexels.com/@codioful/) | [Pexels License](https://www.pexels.com/license/) |
 | 04-glass-building.webp | [Unsplash 9SWzsdEoLP4](https://unsplash.com/photos/blue-glass-building-under-purple-sky-during-daytime-9SWzsdEoLP4) | [Lance Anderson](https://unsplash.com/@lanceanderson) | [Unsplash License](https://unsplash.com/license) |
 | 05-pastel-blur.webp | [Unsplash GIBqrWNIZW8](https://unsplash.com/photos/a-blurry-image-of-a-pink-and-blue-background-GIBqrWNIZW8) | [Plufow Le Studio](https://unsplash.com/@plufow) | [Unsplash License](https://unsplash.com/license) |
+
+## rose-pine
+
+Photographs by the people below. Each was edited for Kaizian: color-adjusted toward the Rosé Pine Dawn palette (hue, saturation and color balance; in `01-palm-silhouettes` and `06-green-shutters` the palms and shutters are recolored to the foam accent), cropped to 16:9, and resized to 3840×2160 (`02-hazy-mountains` was upscaled from 2560 px wide). `02-hazy-mountains` and `04-pink-cloud` were also smoothed to remove noise and color mottling.
+
+| File | Photo | Photographer | License |
+|---|---|---|---|
+| 01-palm-silhouettes.webp | [Unsplash R-ajbZ_5hX0](https://unsplash.com/photos/silhouetted-palm-trees-against-a-gradient-sky-R-ajbZ_5hX0) | [cool guy jon](https://unsplash.com/@cool_guy_jon) | [Unsplash License](https://unsplash.com/license) |
+| 02-hazy-mountains.webp | [Unsplash l9XWp3S9yuk](https://unsplash.com/photos/hazy-mountain-layers-at-sunrise-with-orange-sky-l9XWp3S9yuk) | [Daniil Silantev](https://unsplash.com/@betagamma) | [Unsplash License](https://unsplash.com/license) |
+| 03-pale-petals.webp | [Unsplash hW40_9iFoJE](https://unsplash.com/photos/pink-cluster-flower-hW40_9iFoJE) | [Xuan Nguyen](https://unsplash.com/@darthxuan) | [Unsplash License](https://unsplash.com/license) |
+| 04-pink-cloud.webp | [Pexels 2948636](https://www.pexels.com/photo/white-and-purple-cloud-2948636/) | [Mont fotografias](https://www.pexels.com/@mont-fotografias-385313/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-pink-dune.webp | [Unsplash RTsz8oE9iq0](https://unsplash.com/photos/a-pink-hill-with-a-blue-sky-in-the-background-RTsz8oE9iq0) | [Mo](https://unsplash.com/@mo_design_3d) | [Unsplash License](https://unsplash.com/license) |
+| 06-green-shutters.webp | [Unsplash 8oydDuX4AAM](https://unsplash.com/photos/brown-awning-near-wooden-window-8oydDuX4AAM) | [Chris Barbalis](https://unsplash.com/@cbarbalis) | [Unsplash License](https://unsplash.com/license) |
+| 07-cherry-blossom.webp | [Unsplash up_IHPsJvSI](https://unsplash.com/photos/pink-cherry-blossom-in-close-up-photography-up_IHPsJvSI) | [TOMOKO UJI](https://unsplash.com/@ujitomo) | [Unsplash License](https://unsplash.com/license) |
