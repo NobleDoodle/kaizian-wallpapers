@@ -37,3 +37,20 @@ Photographs by the artists below, and one telescope image. Each was edited for K
 | 11-milky-way-arch.webp | [Unsplash IPCh5x1whiQ](https://unsplash.com/photos/milky-way-arching-over-a-rocky-mountain-path-IPCh5x1whiQ) | [Sebastian Knoll](https://unsplash.com/@skenb) | [Unsplash License](https://unsplash.com/license) |
 | 12-under-the-glow.webp | [Unsplash oMpAz-DN-9I](https://unsplash.com/photos/silhouette-photography-of-person-oMpAz-DN-9I) | [Greg Rakozy](https://unsplash.com/@grakozy) | [Unsplash License](https://unsplash.com/license) |
 | 13-stars-over-lake.webp | [Pexels 25953514](https://www.pexels.com/photo/stars-on-night-sky-over-lake-25953514/) | [Troy Olson](https://www.pexels.com/@city2forest/) | [Pexels License](https://www.pexels.com/license/) |
+
+## hackerman
+
+Photographs by the people below. Each was edited for Kaizian: color-adjusted toward the Hackerman palette (hue, saturation and color balance; warm city lights recolored to mint and aqua), cropped to 16:9, and resized to 3840×2160 (`04-green-circuit` was upscaled from 2816 px wide).
+
+| File | Image | Credit | License |
+|---|---|---|---|
+| 01-glowing-traces.webp | [Unsplash M0yAcynJr6M](https://unsplash.com/photos/a-close-up-of-a-computer-motherboard-in-the-dark-M0yAcynJr6M) | [Vishnu Mohanan](https://unsplash.com/@vishnumaiea) | [Unsplash License](https://unsplash.com/license) |
+| 02-aurora-curtain.webp | [Pexels 18945828](https://www.pexels.com/photo/green-aurora-borealis-at-night-18945828/) | [Nico Herrmann](https://www.pexels.com/@nevermindnico/) | [Pexels License](https://www.pexels.com/license/) |
+| 03-equipment-rack.webp | [Unsplash ekF932HpB4M](https://unsplash.com/photos/a-close-up-of-a-computer-with-green-lights-ekF932HpB4M) | [Tyler](https://unsplash.com/@tylergm) | [Unsplash License](https://unsplash.com/license) |
+| 04-green-circuit.webp | ["Green circuit board II"](<https://commons.wikimedia.org/wiki/File:Green_circuit_board_II_(2389301870).jpg>), modified from the original | Peter Shanks from Hobart, Australia, via Wikimedia Commons | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| 05-city-horizon.webp | [Unsplash oBUUbfmHKwM](https://unsplash.com/photos/time-lapse-photography-of-city-during-night-time-oBUUbfmHKwM) | [Arturo Kast](https://unsplash.com/@akast) | [Unsplash License](https://unsplash.com/license) |
+| 06-memory-chips.webp | [Pexels 36169771](https://www.pexels.com/photo/close-up-of-computer-circuit-board-components-36169771/) | [Jakub Pabis](https://www.pexels.com/@jakub-pabis-147246622/) | [Pexels License](https://www.pexels.com/license/) |
+| 07-city-blocks.webp | [Unsplash coxmg6EHT_Y](https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-coxmg6EHT_Y) | [Florian Schmid](https://unsplash.com/@florianschmid) | [Unsplash License](https://unsplash.com/license) |
+| 08-street-grid.webp | [Pexels 2366010](https://www.pexels.com/photo/bird-s-eye-view-photography-of-city-with-lights-2366010/) | [W W](https://www.pexels.com/@w-w-299285/) | [Pexels License](https://www.pexels.com/license/) |
+| 09-wire-grid.webp | [Unsplash wbimG3DEN6I](https://unsplash.com/photos/black-metal-frame-with-light-wbimG3DEN6I) | [Samuel Sng](https://unsplash.com/@samuelsngx) | [Unsplash License](https://unsplash.com/license) |
+| 10-towers-from-above.webp | [Unsplash SUgLjjaZAKk](https://unsplash.com/photos/aerial-view-of-city-buildings-during-night-time-SUgLjjaZAKk) | [JC Gellidon](https://unsplash.com/@jcgellidon) | [Unsplash License](https://unsplash.com/license) |
