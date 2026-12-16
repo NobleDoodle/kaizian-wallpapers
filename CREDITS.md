@@ -212,3 +212,18 @@ Photographs by the people below. Each was edited for Kaizian: warm tones muted, 
 | 09-glass-corner.webp | [Pexels 40767884](https://www.pexels.com/photo/modern-glass-facade-of-urban-office-building-40767884/) | [Blackcurrant Great](https://www.pexels.com/@blackcurrant-great-2016663774/) | [Pexels License](https://www.pexels.com/license/) |
 | 10-parking-ramp.webp | [Unsplash 4or9wfgs9Tg](https://unsplash.com/photos/an-empty-parking-garage-with-a-ramp-leading-up-to-it-4or9wfgs9Tg) | [KC Shum](https://unsplash.com/@kcshum) | [Unsplash License](https://unsplash.com/license) |
 | 11-calculator-keyboard.webp | [Unsplash Q1OoejiH0vo](https://unsplash.com/photos/a-close-up-of-a-calculator-and-a-keyboard-Q1OoejiH0vo) | [Taiki Ishikawa](https://unsplash.com/@fl__q) | [Unsplash License](https://unsplash.com/license) |
+
+## jade
+
+Seven photographs and one painting split into five wallpapers. Each was edited for Kaizian: made semi-monochrome on the jade ramp measured from the earlier wallpapers, with a little of its own color kept (less for the painting, so its silk reads jade rather than beige); cropped to 16:9 and resized to 3840×2160. `08`–`12` are five overlapping full-height sections of the scroll, in order from left to right, each upscaled from 2022 px tall.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-karst-river.webp | [Unsplash f_jBvzQIgig](https://unsplash.com/photos/lush-green-karst-mountains-flank-a-winding-river-f_jBvzQIgig) | [Ekaterina Zlotnikova](https://unsplash.com/@katja_zlotnikova) | [Unsplash License](https://unsplash.com/license) |
+| 02-pines-in-fog.webp | [Unsplash eCUgVv7K6_E](https://unsplash.com/photos/green-pine-trees-eCUgVv7K6_E) | [Jay Heike](https://unsplash.com/@jayrheike) | [Unsplash License](https://unsplash.com/license) |
+| 03-mountains-in-fog.webp | [Pexels 14771945](https://www.pexels.com/photo/green-mountains-with-crawling-thick-fog-14771945/) | [Quang Nguyen Vinh](https://www.pexels.com/@quang-nguyen-vinh-222549/) | [Pexels License](https://www.pexels.com/license/) |
+| 04-tree-over-valley.webp | [Pexels 16573082](https://www.pexels.com/photo/tree-and-valley-16573082/) | [Jansher Chakkittammal](https://www.pexels.com/@jansher-chakkittammal-230257630/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-stormy-mountains.webp | [Pexels 28611545](https://www.pexels.com/photo/dramatic-mountain-landscape-under-stormy-skies-28611545/) | [Ne Hayaldesin](https://www.pexels.com/@nehayaldesin/) | [Pexels License](https://www.pexels.com/license/) |
+| 06-abstract-paint.webp | [Pexels 28351631](https://www.pexels.com/photo/a-green-and-purple-abstract-painting-with-a-white-background-28351631/) | [Landiva Weber](https://www.pexels.com/@diva/) | [Pexels License](https://www.pexels.com/license/) |
+| 07-misty-forest.webp | [Unsplash LrD_ONfxHdI](https://unsplash.com/photos/green-trees-on-forest-during-daytime-LrD_ONfxHdI) | [Nadiia Ploshchenko](https://unsplash.com/@still_loony) | [Unsplash License](https://unsplash.com/license) |
+| 08-hundred-steeds-1.webp … 12-hundred-steeds-5.webp | [One Hundred Horses](https://commons.wikimedia.org/wiki/File:A_Hundred_Steeds.jpg), 1728, ink and colors on silk, National Palace Museum, Taipei; via Wikimedia Commons | Giuseppe Castiglione (Lang Shining) | Public domain |
