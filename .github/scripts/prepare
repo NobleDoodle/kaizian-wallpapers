@@ -13,12 +13,25 @@
 #   PREPARE_QUALITY    the WebP quality for photographs (default 80)
 #   PREPARE_REENCODE=1 also re-encode stills already within the cap; such a still is replaced
 #                      (or a JPEG/PNG gets its .webp) only when the result is smaller.
+#   PREPARE_DITHER=1   for a still whose gradients band: resize in linear light at float
+#                      precision, add +-1 LSB triangular dither in sRGB (one noise field for
+#                      every channel, none where the luma rounds to 0 or 255) and write
+#                      lossless WebP, or lossy at PREPARE_DITHER_QUALITY where that keeps the
+#                      dither. Always replaces the still, whatever the size. Needs an HDRI
+#                      ImageMagick 7.
+#   PREPARE_DEBAND=1   as PREPARE_DITHER, after first smoothing terraces already baked into
+#                      the source, at 16 bits per channel. Needs ffmpeg.
 
 set -euo pipefail
 
 MAX_EDGE=${PREPARE_MAX_EDGE:-5120}
 QUALITY=${PREPARE_QUALITY:-80}
 REENCODE=${PREPARE_REENCODE:-0}
+DEBAND=${PREPARE_DEBAND:-0}
+DITHER=${PREPARE_DITHER:-$DEBAND}
+DITHER_QUALITY=${PREPARE_DITHER_QUALITY:-}
+[[ -z $DITHER_QUALITY || ( $DITHER_QUALITY =~ ^[0-9]+$ && $DITHER_QUALITY -ge 1 && $DITHER_QUALITY -le 99 ) ]] \
+  || { echo "PREPARE_DITHER_QUALITY must be 1-99 (lossless is the default)" >&2; exit 1; }
 
 (($# > 0)) || { echo "usage: .github/scripts/prepare <image> [image ...]" >&2; exit 1; }
 
@@ -38,6 +51,11 @@ fi
 for tool in cwebp webpinfo webpmux; do
   command -v "$tool" >/dev/null 2>&1 || { echo "$tool is required (install webp on Ubuntu/macOS or libwebp-utils on Arch)" >&2; exit 1; }
 done
+if [[ $DITHER == 1 ]]; then
+  [[ ${MAGICK[0]} == magick ]] && magick -version | grep -q HDRI \
+    || { echo "PREPARE_DITHER needs an HDRI build of ImageMagick 7: the dither needs the unquantised resize" >&2; exit 1; }
+fi
+[[ $DEBAND != 1 ]] || command -v ffmpeg >/dev/null 2>&1 || { echo "PREPARE_DEBAND needs ffmpeg" >&2; exit 1; }
 
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
@@ -61,6 +79,31 @@ is_lossless_source() {
   esac
 }
 
+# Resize to WxH unquantised, add the dither and write an 8-bit PNG (see PREPARE_DITHER).
+dither_to_png() {
+  local input=$1 tw=$2 th=$3 out=$4 gray=()
+  # ImageMagick reads -x, +x, @x and fmt:x specially and has no end-of-options marker,
+  # so relative paths go in as ./path.
+  [[ $input == /* ]] || input=./${input#./}
+  [[ $(magick identify -format "%[colorspace]" "$input") == Gray ]] && gray=(-colorspace gray)
+  if [[ $DEBAND == 1 ]]; then
+    magick "$input" -depth 16 "$tmp/source16.png"
+    ffmpeg -v error -y -i "$tmp/source16.png" -vf "format=gbrp16le,deband=1thr=0.015:2thr=0.015:3thr=0.015:range=32:blur=1:coupling=1" -frames:v 1 "$tmp/debanded.png"
+    input=$tmp/debanded.png
+  fi
+  # One process, so the resize stays unquantised until the final -depth 8.
+  # List: 0 float image, 1 triangular noise in [0,1], 2 dithered, 3 mask of pixels to dither.
+  magick "$input" -alpha off -colorspace RGB -filter Lanczos -resize "${tw}x${th}!" -colorspace sRGB "${gray[@]}" \
+    \( -size "${tw}x${th}" xc:black -seed 11 +noise Random -channel R -separate +channel \) \
+    \( -size "${tw}x${th}" xc:black -seed 23 +noise Random -channel R -separate +channel \) \
+    \( -clone 1,2 -evaluate-sequence mean \) -delete 1,2 \
+    \( -clone 0,1 -compose Mathematics -define compose:args='0,0.00784314,1,-0.00392157' -composite -clamp \) \
+    \( -clone 0 -colorspace gray -threshold 0.19608% \) \
+    \( -clone 0 -colorspace gray -threshold 99.80392% -negate \) \
+    \( -clone 3,4 -compose Multiply -composite \) -delete 1,3,4 \
+    -compose Over -composite -depth 8 "${gray[@]}" +profile '!icc,*' "PNG24:$out"
+}
+
 is_rgb_icc() {
   local icc=$1 space
   [[ -s $icc ]] || return 1
@@ -80,7 +123,7 @@ for src in "$@"; do
   fi
 
   read -r w h <<<"$dims"
-  if (( w <= MAX_EDGE && h <= MAX_EDGE )) && [[ $REENCODE != 1 ]]; then
+  if (( w <= MAX_EDGE && h <= MAX_EDGE )) && [[ $REENCODE != 1 && $DITHER != 1 ]]; then
     echo "skip $src (${w}x${h} already <= ${MAX_EDGE}px)"
     continue
   fi
@@ -117,7 +160,25 @@ for src in "$@"; do
     has_rgb_icc=1
   fi
 
-  if is_lossless_source "$src" "$ext" && (( colors <= 256 )); then
+  if [[ $DITHER == 1 ]]; then
+    (( has_alpha == 0 )) || { echo "$src: PREPARE_DITHER does not handle alpha" >&2; exit 1; }
+    tw=$w th=$h
+    if (( w > MAX_EDGE || h > MAX_EDGE )); then
+      if (( w >= h )); then tw=$MAX_EDGE th=$(( (h * MAX_EDGE + w / 2) / w ))
+      else th=$MAX_EDGE tw=$(( (w * MAX_EDGE + h / 2) / h )); fi
+    fi
+    dither_to_png "$src" "$tw" "$th" "$ref_png"
+    if [[ -n $DITHER_QUALITY ]]; then
+      cwebp -quiet -q "$DITHER_QUALITY" -m 6 -sharp_yuv -o "$out_webp" -- "$ref_png"
+      mode="dithered-q${DITHER_QUALITY}"
+      psnr=$(psnr_of "$ref_png" "$out_webp")
+    else
+      cwebp -quiet -lossless -z 9 -o "$out_webp" -- "$ref_png"
+      mode="dithered-lossless"
+      psnr="inf"
+    fi
+    [[ $DEBAND == 1 ]] && mode="debanded-$mode"
+  elif is_lossless_source "$src" "$ext" && (( colors <= 256 )); then
     # Preserve the exact palette of lossless indexed/flat art without Lanczos blur.
     png_fmt="PNG8"
     (( has_alpha == 1 )) && png_fmt="PNG32"
@@ -145,8 +206,9 @@ for src in "$@"; do
 
   read -r nw nh <<<"$("${IDENTIFY[@]}" -ping -format "%w %h" -- "$out_webp")"
   new_sz=$(file_size "$out_webp")
-  # Within the cap, a re-encode must earn its place: kept only when smaller.
-  if (( w <= MAX_EDGE && h <= MAX_EDGE && new_sz >= orig_sz )); then
+  # Within the cap, a re-encode must earn its place: kept only when smaller. A dithered
+  # still is kept whatever its size, since it is made for its gradients.
+  if (( w <= MAX_EDGE && h <= MAX_EDGE && new_sz >= orig_sz )) && [[ $DITHER != 1 ]]; then
     printf "keep %-40s %5dx%-4d (%6.1fK): %s would be %.1fK\n" "$src" "$w" "$h" \
       "$(awk -v s="$orig_sz" 'BEGIN{print s/1024}')" "$mode" "$(awk -v s="$new_sz" 'BEGIN{print s/1024}')"
     continue
