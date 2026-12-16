@@ -116,3 +116,16 @@ Photographs by the people below. Each was edited for Kaizian: color-adjusted tow
 | 05-pink-dune.webp | [Unsplash RTsz8oE9iq0](https://unsplash.com/photos/a-pink-hill-with-a-blue-sky-in-the-background-RTsz8oE9iq0) | [Mo](https://unsplash.com/@mo_design_3d) | [Unsplash License](https://unsplash.com/license) |
 | 06-green-shutters.webp | [Unsplash 8oydDuX4AAM](https://unsplash.com/photos/brown-awning-near-wooden-window-8oydDuX4AAM) | [Chris Barbalis](https://unsplash.com/@cbarbalis) | [Unsplash License](https://unsplash.com/license) |
 | 07-cherry-blossom.webp | [Unsplash up_IHPsJvSI](https://unsplash.com/photos/pink-cherry-blossom-in-close-up-photography-up_IHPsJvSI) | [TOMOKO UJI](https://unsplash.com/@ujitomo) | [Unsplash License](https://unsplash.com/license) |
+
+## matte-black
+
+Photographs by the people below. Each was edited for Kaizian: stray colors neutralized and warm lights moved toward Matte Black's amber accent, cropped to 16:9, and resized to 3840×2160 (`04-bird-and-sun` and `06-amber-window` were upscaled, from 3401 and 2883 px wide).
+
+| File | Photo | Photographer | License |
+|---|---|---|---|
+| 01-golden-waves.webp | [Unsplash BT6AXIbfIYo](https://unsplash.com/photos/dark-ocean-waves-with-golden-light-reflections-BT6AXIbfIYo) | [katsuma tanaka](https://unsplash.com/@kt2080) | [Unsplash License](https://unsplash.com/license) |
+| 02-plant-and-sun.webp | [Unsplash r2ODt67UZDQ](https://unsplash.com/photos/silhouette-of-plant-during-sunset-r2ODt67UZDQ) | [Arjun MJ](https://unsplash.com/@arjun_mj) | [Unsplash License](https://unsplash.com/license) |
+| 03-filament-bulb.webp | [Unsplash zCrXXnapnCo](https://unsplash.com/photos/turned-on-yellow-incandescent-bulb-zCrXXnapnCo) | [Vlad Kutepov](https://unsplash.com/@kvtepov) | [Unsplash License](https://unsplash.com/license) |
+| 04-bird-and-sun.webp | [Pexels 31059858](https://www.pexels.com/photo/silhouette-of-bird-flying-across-vibrant-sun-31059858/) | [Bitnik Gao](https://www.pexels.com/@bitnik/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-lighthouse.webp | [Unsplash luyqrtZaWmg](https://unsplash.com/photos/silhouette-of-lighthouse-at-sunset-luyqrtZaWmg) | [Tim Foster](https://unsplash.com/@timberfoster) | [Unsplash License](https://unsplash.com/license) |
+| 06-amber-window.webp | [Unsplash YHeaJhTaO68](https://unsplash.com/photos/black-and-red-window-frame-YHeaJhTaO68) | [Ming Lv](https://unsplash.com/@ppop) | [Unsplash License](https://unsplash.com/license) |
