@@ -22,7 +22,7 @@ QUALITY=${PREPARE_QUALITY:-80}
 REENCODE=${PREPARE_REENCODE:-0}
 # Gradient stills that band when encoded lossy (AGENTS.md): never re-encoded here; rebuild
 # them with .github/scripts/dither at their listed encoding.
-PROTECTED=" vantablack/1-twisted-stairs vantablack/2-layers-deep vantablack/3-layers-stacked white/3-white lupine/01-cherry-blossom-bokeh ristretto/3-industrial-moon catppuccin-latte/1-color-fade "
+PROTECTED=" white/3-white lupine/01-cherry-blossom-bokeh ristretto/3-industrial-moon catppuccin-latte/1-color-fade "
 
 (($# > 0)) || { echo "usage: .github/scripts/prepare <image> [image ...]" >&2; exit 1; }
 

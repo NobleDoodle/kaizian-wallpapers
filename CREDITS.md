@@ -54,3 +54,19 @@ Photographs by the people below. Each was edited for Kaizian: color-adjusted tow
 | 08-street-grid.webp | [Pexels 2366010](https://www.pexels.com/photo/bird-s-eye-view-photography-of-city-with-lights-2366010/) | [W W](https://www.pexels.com/@w-w-299285/) | [Pexels License](https://www.pexels.com/license/) |
 | 09-wire-grid.webp | [Unsplash wbimG3DEN6I](https://unsplash.com/photos/black-metal-frame-with-light-wbimG3DEN6I) | [Samuel Sng](https://unsplash.com/@samuelsngx) | [Unsplash License](https://unsplash.com/license) |
 | 10-towers-from-above.webp | [Unsplash SUgLjjaZAKk](https://unsplash.com/photos/aerial-view-of-city-buildings-during-night-time-SUgLjjaZAKk) | [JC Gellidon](https://unsplash.com/@jcgellidon) | [Unsplash License](https://unsplash.com/license) |
+
+## vantablack
+
+Photographs by the people below. Each was edited for Kaizian: desaturated to neutral grey, its contrast deepened and its whites toned down to light grey, cropped to 16:9, and resized to 3840×2160 (`09-solar-eclipse` was upscaled from 2268 px wide).
+
+| File | Photo | Photographer | License |
+|---|---|---|---|
+| 01-spiral-staircase.webp | [Unsplash zgIpwgpF87U](https://unsplash.com/photos/a-black-and-white-photo-of-a-circular-object-zgIpwgpF87U) | [Max Berger](https://unsplash.com/@maxberger) | [Unsplash License](https://unsplash.com/license) |
+| 02-silver-curves.webp | [Unsplash bm8A-MmCphI](https://unsplash.com/photos/a-black-and-white-photo-of-an-abstract-object-bm8A-MmCphI) | [Pro K](https://unsplash.com/@upmodern) | [Unsplash License](https://unsplash.com/license) |
+| 03-black-sand.webp | [Unsplash kz63JaDm9V4](https://unsplash.com/photos/a-black-and-white-photo-of-a-sand-dune-kz63JaDm9V4) | [Jan Folwarczny](https://unsplash.com/@janfolwarczny) | [Unsplash License](https://unsplash.com/license) |
+| 04-dark-facade.webp | [Unsplash zHwrZWdkddQ](https://unsplash.com/photos/a-very-tall-building-with-lots-of-windows-zHwrZWdkddQ) | [Klim Musalimov](https://unsplash.com/@klim11) | [Unsplash License](https://unsplash.com/license) |
+| 05-dark-room.webp | [Unsplash mOHXMm77fX0](https://unsplash.com/photos/silhouette-of-woman-in-dark-room-mOHXMm77fX0) | [Soheb Zaidi](https://unsplash.com/@msohebzaidi) | [Unsplash License](https://unsplash.com/license) |
+| 06-single-light.webp | [Unsplash io8ALzlfrKk](https://unsplash.com/photos/dark-hallway-with-a-single-light-at-the-end-io8ALzlfrKk) | [Mariola Grobelska](https://unsplash.com/@mariolagr) | [Unsplash License](https://unsplash.com/license) |
+| 07-fabric-curve.webp | [Unsplash 22dwFKq8hFk](https://unsplash.com/photos/a-black-and-white-photo-of-a-curved-object-22dwFKq8hFk) | [Voicu Apostol](https://unsplash.com/@cerpow) | [Unsplash License](https://unsplash.com/license) |
+| 08-stairwell.webp | [Unsplash Iq_CmtdN8L4](https://unsplash.com/photos/repeating-rectangular-stairwell-structure-Iq_CmtdN8L4) | [Lukáš Parničan](https://unsplash.com/@lukasparnican) | [Unsplash License](https://unsplash.com/license) |
+| 09-solar-eclipse.webp | [Unsplash 7YiZKj9A3DM](https://unsplash.com/photos/solar-eclipse-7YiZKj9A3DM) | [Mathew Schwartz](https://unsplash.com/@cadop) | [Unsplash License](https://unsplash.com/license) |
