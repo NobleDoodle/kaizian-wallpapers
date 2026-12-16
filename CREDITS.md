@@ -162,3 +162,16 @@ Two paintings and four photographs. Each was edited for Kaizian: made monochrome
 | 04-ridge-in-mist.webp | [Unsplash DrL7iy0C8KM](https://unsplash.com/photos/white-clouds-over-green-mountain-DrL7iy0C8KM) | [Heike Trautmann](https://unsplash.com/@h_trautma) | [Unsplash License](https://unsplash.com/license) |
 | 05-milky-way-figure.webp | [Unsplash m_MdXo-axyg](https://unsplash.com/photos/silhouette-of-person-under-starry-sky-m_MdXo-axyg) | [Usukhbayar Gankhuyag](https://unsplash.com/@usukbayer) | [Unsplash License](https://unsplash.com/license) |
 | 06-peak-in-mist.webp | [Pexels 39296884](https://www.pexels.com/photo/misty-mountain-landscape-with-lush-green-hills-39296884/) | [Zaur Takhgiriev](https://www.pexels.com/@zkadoshi/) | [Pexels License](https://www.pexels.com/license/) |
+
+## last-horizon
+
+Photographs and one illustration by the people below. Each was edited for Kaizian: warm sunset colors moved toward Last Horizon's coral and dusty rose, yellows softened and blues greyed toward its muted teal, keeping their blacks; cropped to 16:9 and resized to 3840×2160.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-figure-on-dune.webp | [Unsplash piZUyb8RlvI](https://unsplash.com/photos/a-person-standing-on-top-of-a-sandy-hill-piZUyb8RlvI) | [Qingqing Cai](https://unsplash.com/@qingqingok) | [Unsplash License](https://unsplash.com/license) |
+| 02-red-planet.webp | [Unsplash BNPZQSDC4TY](https://unsplash.com/illustrations/glowing-red-planet-in-starry-space-BNPZQSDC4TY) (illustration) | [Sash M](https://unsplash.com/@sashmahara) | [Unsplash License](https://unsplash.com/license) |
+| 03-sun-dark-horizon.webp | [Unsplash avgcBsjUeUs](https://unsplash.com/photos/orange-sun-over-dark-rocky-horizon-avgcBsjUeUs) | [Karam Altwaissi](https://unsplash.com/@karam_altwaissi) | [Unsplash License](https://unsplash.com/license) |
+| 04-blue-orange-bokeh.webp | [Pexels 255464](https://www.pexels.com/photo/defocused-image-of-illuminated-lights-at-night-255464/) | [Pixabay](https://www.pexels.com/@pixabay/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-mountain-twilight.webp | [Pexels 32901664](https://www.pexels.com/photo/dramatic-mountain-silhouette-at-twilight-32901664/) | [Francesco Ungaro](https://www.pexels.com/@francesco-ungaro/) | [Pexels License](https://www.pexels.com/license/) |
+| 06-salt-flat-dusk.webp | [Pexels 10649940](https://www.pexels.com/photo/silhouette-of-mountains-during-sunset-10649940/) | [Vitaly Kushnir](https://www.pexels.com/@kartatos/) | [Pexels License](https://www.pexels.com/license/) |
