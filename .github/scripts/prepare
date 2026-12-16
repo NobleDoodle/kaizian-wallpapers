@@ -12,17 +12,13 @@
 #   PREPARE_MAX_EDGE   the long-edge cap (default 5120)
 #   PREPARE_QUALITY    the WebP quality for photographs (default 80)
 #   PREPARE_REENCODE=1 also re-encode stills already within the cap; such a still is replaced
-#                      (or a JPEG/PNG gets its .webp) only when the result is smaller. The
-#                      stills AGENTS.md protects are always left alone.
+#                      (or a JPEG/PNG gets its .webp) only when the result is smaller.
 
 set -euo pipefail
 
 MAX_EDGE=${PREPARE_MAX_EDGE:-5120}
 QUALITY=${PREPARE_QUALITY:-80}
 REENCODE=${PREPARE_REENCODE:-0}
-# Gradient stills that band when encoded lossy (AGENTS.md): never re-encoded here; rebuild
-# them with .github/scripts/dither at their listed encoding.
-PROTECTED=" white/3-white lupine/01-cherry-blossom-bokeh ristretto/3-industrial-moon catppuccin-latte/1-color-fade "
 
 (($# > 0)) || { echo "usage: .github/scripts/prepare <image> [image ...]" >&2; exit 1; }
 
@@ -84,11 +80,6 @@ for src in "$@"; do
   fi
 
   read -r w h <<<"$dims"
-  stem=${src%.*}; stem=${stem#./}; key=${stem#"${stem%/*/*}/"}
-  if [[ $PROTECTED == *" $key "* ]]; then
-    echo "skip $src (protected gradient still: rebuild with .github/scripts/dither)"
-    continue
-  fi
   if (( w <= MAX_EDGE && h <= MAX_EDGE )) && [[ $REENCODE != 1 ]]; then
     echo "skip $src (${w}x${h} already <= ${MAX_EDGE}px)"
     continue
