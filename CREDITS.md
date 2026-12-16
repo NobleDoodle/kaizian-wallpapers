@@ -90,3 +90,15 @@ Photographs by the people below. Each was edited for Kaizian: color removed to n
 | 11-cloth-folds.webp | [Unsplash pX-Jn5Vc62U](https://unsplash.com/photos/a-black-and-white-photo-of-a-white-cloth-pX-Jn5Vc62U) | [Sandra Filipe](https://unsplash.com/@sandra_filipe) | [Unsplash License](https://unsplash.com/license) |
 | 12-white-fronds.webp | [Unsplash Sw7f58YJbc0](https://unsplash.com/photos/closeup-photo-of-white-leaves-Sw7f58YJbc0) | [Evie S.](https://unsplash.com/@evieshaffer) | [Unsplash License](https://unsplash.com/license) |
 | 13-geese.webp | [Unsplash F38I984I-gI](https://unsplash.com/photos/low-angle-photography-of-flock-of-birds-flying-under-white-sky-during-daytime-F38I984I-gI) | [Jorgen Hendriksen](https://unsplash.com/@jor9en) | [Unsplash License](https://unsplash.com/license) |
+
+## catppuccin-latte
+
+Photographs and images by the people below. Each was edited for Kaizian: lightened, softened and color-adjusted toward Catppuccin Latte's pastels, cropped to 16:9, and resized to 3840×2160 (`02-pink-clouds` was upscaled from 2589 px wide).
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-pink-violet-clouds.webp | [Unsplash 8P-uQaTd8rw](https://unsplash.com/photos/cloudy-sky-8P-uQaTd8rw) | [Rodion Kutsaiev](https://unsplash.com/@frostroomhead) | [Unsplash License](https://unsplash.com/license) |
+| 02-pink-clouds.webp | [Unsplash 3YrppYQPoCI](https://unsplash.com/photos/white-clouds-3YrppYQPoCI) | [Guillaume Galtier](https://unsplash.com/@paititi) | [Unsplash License](https://unsplash.com/license) |
+| 03-pastel-gradient.webp | [Pexels 7134981](https://www.pexels.com/photo/a-pastel-color-gradient-7134981/) | [Codioful (formerly Gradienta)](https://www.pexels.com/@codioful/) | [Pexels License](https://www.pexels.com/license/) |
+| 04-glass-building.webp | [Unsplash 9SWzsdEoLP4](https://unsplash.com/photos/blue-glass-building-under-purple-sky-during-daytime-9SWzsdEoLP4) | [Lance Anderson](https://unsplash.com/@lanceanderson) | [Unsplash License](https://unsplash.com/license) |
+| 05-pastel-blur.webp | [Unsplash GIBqrWNIZW8](https://unsplash.com/photos/a-blurry-image-of-a-pink-and-blue-background-GIBqrWNIZW8) | [Plufow Le Studio](https://unsplash.com/@plufow) | [Unsplash License](https://unsplash.com/license) |
