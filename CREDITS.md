@@ -175,3 +175,20 @@ Photographs and one illustration by the people below. Each was edited for Kaizia
 | 04-blue-orange-bokeh.webp | [Pexels 255464](https://www.pexels.com/photo/defocused-image-of-illuminated-lights-at-night-255464/) | [Pixabay](https://www.pexels.com/@pixabay/) | [Pexels License](https://www.pexels.com/license/) |
 | 05-mountain-twilight.webp | [Pexels 32901664](https://www.pexels.com/photo/dramatic-mountain-silhouette-at-twilight-32901664/) | [Francesco Ungaro](https://www.pexels.com/@francesco-ungaro/) | [Pexels License](https://www.pexels.com/license/) |
 | 06-salt-flat-dusk.webp | [Pexels 10649940](https://www.pexels.com/photo/silhouette-of-mountains-during-sunset-10649940/) | [Vitaly Kushnir](https://www.pexels.com/@kartatos/) | [Pexels License](https://www.pexels.com/license/) |
+
+## miasma
+
+Two paintings and eight photographs. Each was edited for Kaizian: muted toward Miasma's dark olive greys, each image's warmth matched to the earlier wallpapers', with contrast and a little olive added where it read washed out; cropped to 16:9 and resized to 3840×2160 (`01-marsh-at-dusk` is cropped inside the painting's edge; `04-misty-bog` was upscaled from 3646 px wide).
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-marsh-at-dusk.webp | [A Marsh in a Forest at Dusk](https://commons.wikimedia.org/wiki/File:Jacob_Isaacksz_van_Ruisdael_-_A_Marsh_in_a_Forest_at_Dusk_-_Google_Art_Project.jpg), c. 1660, oil on canvas, Bilbao Fine Arts Museum, 92/118; Google Art Project, via Wikimedia Commons | Jacob van Ruisdael | Public domain |
+| 02-misty-reeds.webp | [Unsplash vZ_2d9QNYU0](https://unsplash.com/photos/reeds-in-misty-riverbank-vZ_2d9QNYU0) | [Wolfgang Hasselmann](https://unsplash.com/@wolfgang_hasselmann) | [Unsplash License](https://unsplash.com/license) |
+| 03-green-moss.webp | [Pexels 30823857](https://www.pexels.com/photo/close-up-of-green-moss-on-a-dark-surface-30823857/) | [Engin Akyurt](https://www.pexels.com/@enginakyurt/) | [Pexels License](https://www.pexels.com/license/) |
+| 04-misty-bog.webp | [Pexels 34155613](https://www.pexels.com/photo/serene-misty-landscape-in-estonia-bog-34155613/) | [Evelin Magnus](https://www.pexels.com/@evelin/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-forest-mushrooms.webp | [Unsplash BnAZwatR6t4](https://unsplash.com/photos/mushrooms-growing-on-the-ground-in-a-forest-BnAZwatR6t4) | [Anna Saveleva](https://unsplash.com/@paneva) | [Unsplash License](https://unsplash.com/license) |
+| 06-peeling-wall.webp | [Pexels 36025469](https://www.pexels.com/photo/aged-wall-texture-with-peeling-paint-detail-36025469/) | [Subhrajyoti Paul](https://www.pexels.com/@subhrajyoti-paul-447200412/) | [Pexels License](https://www.pexels.com/license/) |
+| 07-driftwood.webp | [Pexels 32179510](https://www.pexels.com/photo/textured-driftwood-close-up-in-magdalena-32179510/) | [Juan Camilo Trujillo Botero](https://www.pexels.com/@juansegmentado/) | [Pexels License](https://www.pexels.com/license/) |
+| 08-pines-in-fog.webp | [Unsplash wAh9itThNKk](https://unsplash.com/photos/pine-tree-tops-in-thick-fog-wAh9itThNKk) | [Yusuf Onuk](https://unsplash.com/@onkysf) | [Unsplash License](https://unsplash.com/license) |
+| 09-flowering-branch.webp | [Unsplash KK_qvQO5QqY](https://unsplash.com/photos/a-close-up-of-a-tree-branch-with-flowers-KK_qvQO5QqY) | [Wyxina Tresse](https://unsplash.com/@wyxina) | [Unsplash License](https://unsplash.com/license) |
+| 10-the-vista.webp | [The Vista](https://commons.wikimedia.org/wiki/File:Ralph_Albert_Blakelock_-_The_Vista_-_47.24_-_Minneapolis_Institute_of_Arts.jpg), c. 1890, oil on canvas, Minneapolis Institute of Art, 47.24, Gift of Mrs. Lyndon King; via Wikimedia Commons | Ralph Albert Blakelock | Public domain |
