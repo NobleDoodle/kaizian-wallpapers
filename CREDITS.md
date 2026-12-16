@@ -192,3 +192,23 @@ Two paintings and eight photographs. Each was edited for Kaizian: muted toward M
 | 08-pines-in-fog.webp | [Unsplash wAh9itThNKk](https://unsplash.com/photos/pine-tree-tops-in-thick-fog-wAh9itThNKk) | [Yusuf Onuk](https://unsplash.com/@onkysf) | [Unsplash License](https://unsplash.com/license) |
 | 09-flowering-branch.webp | [Unsplash KK_qvQO5QqY](https://unsplash.com/photos/a-close-up-of-a-tree-branch-with-flowers-KK_qvQO5QqY) | [Wyxina Tresse](https://unsplash.com/@wyxina) | [Unsplash License](https://unsplash.com/license) |
 | 10-the-vista.webp | [The Vista](https://commons.wikimedia.org/wiki/File:Ralph_Albert_Blakelock_-_The_Vista_-_47.24_-_Minneapolis_Institute_of_Arts.jpg), c. 1890, oil on canvas, Minneapolis Institute of Art, 47.24, Gift of Mrs. Lyndon King; via Wikimedia Commons | Ralph Albert Blakelock | Public domain |
+
+## b-suite
+
+Photographs by the people below. Each was edited for Kaizian: warm tones muted, blues softened toward B-Suite's sky blue and shadows cooled toward its navy, keeping their blacks; cropped to 16:9 and resized to 3840×2160 (`03-teal-hallway`, `08-concrete-blue-sky` and `11-calculator-keyboard` were upscaled; the sky in `08` was also denoised and smoothed).
+
+`06-bell-labs-atrium` is licensed under CC BY-SA 3.0, as is this edited version of it.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-ring-light-lobby.webp | [Unsplash FcJLI1T-HEk](https://unsplash.com/photos/modern-office-lobby-with-large-windows-and-plants-FcJLI1T-HEk) | [lost voyager](https://unsplash.com/@lostvoyager) | [Unsplash License](https://unsplash.com/license) |
+| 02-vintage-telephones.webp | [Pexels 19504832](https://www.pexels.com/photo/dark-office-interior-with-vintage-telephones-19504832/) | [tu nguyen](https://www.pexels.com/@tu-nguyen-477344610/) | [Pexels License](https://www.pexels.com/license/) |
+| 03-teal-hallway.webp | [Pexels 6895380](https://www.pexels.com/photo/a-hallway-of-a-building-6895380/) | [David Slaager](https://www.pexels.com/@david-slaager-3875806/) | [Pexels License](https://www.pexels.com/license/) |
+| 04-brutalist-corner.webp | [Pexels 3318582](https://www.pexels.com/photo/grayscale-photography-of-concrete-building-3318582/) | [Steve Pancrate](https://www.pexels.com/@steve-pancrate-1746203/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-blue-grid.webp | [Pexels 16513404](https://www.pexels.com/photo/close-up-of-a-light-blue-wall-with-a-square-pattern-16513404/) | [H&CO](https://www.pexels.com/@hngstrm/) | [Pexels License](https://www.pexels.com/license/) |
+| 06-bell-labs-atrium.webp | "[Bell Labs Holmdel, NJ](https://commons.wikimedia.org/wiki/File:Bell_Labs_Holmdel,_NJ.jpg)", via Wikimedia Commons; cropped and color graded | Lawrence Aberle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 07-dark-cubicles.webp | [Pexels 5483059](https://www.pexels.com/photo/empty-lounge-interior-5483059/) | [cottonbro studio](https://www.pexels.com/@cottonbro/) | [Pexels License](https://www.pexels.com/license/) |
+| 08-concrete-blue-sky.webp | [Pexels 4753520](https://www.pexels.com/photo/low-angle-shot-of-a-concrete-building-4753520/) | [Inga Seliverstova](https://www.pexels.com/@inga-sv/) | [Pexels License](https://www.pexels.com/license/) |
+| 09-glass-corner.webp | [Pexels 40767884](https://www.pexels.com/photo/modern-glass-facade-of-urban-office-building-40767884/) | [Blackcurrant Great](https://www.pexels.com/@blackcurrant-great-2016663774/) | [Pexels License](https://www.pexels.com/license/) |
+| 10-parking-ramp.webp | [Unsplash 4or9wfgs9Tg](https://unsplash.com/photos/an-empty-parking-garage-with-a-ramp-leading-up-to-it-4or9wfgs9Tg) | [KC Shum](https://unsplash.com/@kcshum) | [Unsplash License](https://unsplash.com/license) |
+| 11-calculator-keyboard.webp | [Unsplash Q1OoejiH0vo](https://unsplash.com/photos/a-close-up-of-a-calculator-and-a-keyboard-Q1OoejiH0vo) | [Taiki Ishikawa](https://unsplash.com/@fl__q) | [Unsplash License](https://unsplash.com/license) |
