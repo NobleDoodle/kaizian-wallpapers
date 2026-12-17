@@ -253,3 +253,20 @@ Photographs, a 3D render and a watercolor by the people below. Each was edited f
 | 04-sand-flecks.webp | [Unsplash 1CumIBNvLzw](https://unsplash.com/photos/sand-dunes-with-scattered-dark-debris-1CumIBNvLzw) | [Kristaps Ungurs](https://unsplash.com/@kristapsungurs) | [Unsplash License](https://unsplash.com/license) |
 | 05-handwritten-recipe.webp | [Pexels 99562](https://www.pexels.com/photo/white-ruled-paper-99562/) | [Pixabay](https://www.pexels.com/@pixabay/) | [Pexels License](https://www.pexels.com/license/) |
 | 06-cream-waves.webp | [Unsplash UxIcLVdMBFA](https://unsplash.com/photos/a-close-up-of-an-abstract-white-background-UxIcLVdMBFA) (3D render) | [Salvus](https://unsplash.com/@salvuscg) | [Unsplash License](https://unsplash.com/license) |
+
+## retro-82
+
+Photographs, a 3D render and a generated gradient by the people below. `01`–`09` were edited for Kaizian: color-adjusted toward the Retro 82 palette (warm colors moved to coral and orange, cool colors to teal, shadows tinted navy), cropped to 16:9, and resized to 3840×2160; `09-deco-hotel` also has deepened contrast. `10-glitter-glass` is carried over from the earlier set.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-two-records.webp | [Unsplash C_klNw2b3Xg](https://unsplash.com/photos/a-close-up-of-a-disc-with-a-blurry-background-C_klNw2b3Xg) | [Anthony Jacobson](https://unsplash.com/@anthony_jay) | [Unsplash License](https://unsplash.com/license) |
+| 02-neon-ring-sun.webp | [Unsplash glFQhtjc4T8](https://unsplash.com/photos/the-sun-is-setting-over-a-mountain-range-glFQhtjc4T8) (3D render) | [Aperture Vintage](https://unsplash.com/@aperturevintage) | [Unsplash License](https://unsplash.com/license) |
+| 03-lone-tree.webp | [Unsplash kf647ghn58s](https://unsplash.com/photos/silhouette-of-trees-kf647ghn58s) | [Ernest](https://unsplash.com/@ernest_imoesi) | [Unsplash License](https://unsplash.com/license) |
+| 04-palm-clouds.webp | [Unsplash Ukld9OZp6cI](https://unsplash.com/photos/silhouette-of-trees-under-sky-Ukld9OZp6cI) | [Nenad Radojčić](https://unsplash.com/@necone) | [Unsplash License](https://unsplash.com/license) |
+| 05-neon-reflection.webp | [Pexels 1936741](https://www.pexels.com/photo/reflection-of-neon-light-1936741/) | [Brett Sayles](https://www.pexels.com/@brett-sayles/) | [Pexels License](https://www.pexels.com/license/) |
+| 06-teal-record.webp | [Pexels 1389429](https://www.pexels.com/photo/blue-vinyl-record-playing-on-turntable-1389429/) | [Elviss Railijs Bitāns](https://www.pexels.com/@ellis/) | [Pexels License](https://www.pexels.com/license/) |
+| 07-ocean-drive.webp | [Pexels 11457818](https://www.pexels.com/photo/people-on-street-near-nightclubs-11457818/) | [Luis Erives](https://www.pexels.com/@luis-erives-1457235/) | [Pexels License](https://www.pexels.com/license/) |
+| 08-gradient.webp | [Unsplash WmBU1eZFVrc](https://unsplash.com/photos/pink-purple-and-cyan-gradient-WmBU1eZFVrc) | [Plasmanica Generator](https://unsplash.com/@plasmanicagenerator) | [Unsplash License](https://unsplash.com/license) |
+| 09-deco-hotel.webp | [Unsplash Um9AkOiIDcU](https://unsplash.com/photos/hotel-with-neon-sign-at-night-Um9AkOiIDcU) | [Ryan Spencer](https://unsplash.com/@zombience) | [Unsplash License](https://unsplash.com/license) |
+| 10-glitter-glass.webp | [Unsplash bNS4-Lrb7V0](https://unsplash.com/photos/body-of-water-bNS4-Lrb7V0) | [Jr Korpa](https://unsplash.com/@jrkorpa) | [Unsplash License](https://unsplash.com/license) |
