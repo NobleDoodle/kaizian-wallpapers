@@ -270,3 +270,17 @@ Photographs, a 3D render and a generated gradient by the people below. `01`–`0
 | 08-gradient.webp | [Unsplash WmBU1eZFVrc](https://unsplash.com/photos/pink-purple-and-cyan-gradient-WmBU1eZFVrc) | [Plasmanica Generator](https://unsplash.com/@plasmanicagenerator) | [Unsplash License](https://unsplash.com/license) |
 | 09-deco-hotel.webp | [Unsplash Um9AkOiIDcU](https://unsplash.com/photos/hotel-with-neon-sign-at-night-Um9AkOiIDcU) | [Ryan Spencer](https://unsplash.com/@zombience) | [Unsplash License](https://unsplash.com/license) |
 | 10-glitter-glass.webp | [Unsplash bNS4-Lrb7V0](https://unsplash.com/photos/body-of-water-bNS4-Lrb7V0) | [Jr Korpa](https://unsplash.com/@jrkorpa) | [Unsplash License](https://unsplash.com/license) |
+
+## lupine
+
+Photographs by the people below. `01`–`05` were edited for Kaizian: color-adjusted toward the Lupine palette (whites neutralized, teals and cyans moved to azure blue, yellows and greens muted), cropped to 16:9, and resized to 3840×2160. `06-cherry-blossom-bokeh` and `07-pastel-clouds` are carried over from the earlier set.
+
+| File | Photo | Photographer | License |
+|---|---|---|---|
+| 01-shoreline.webp | [Unsplash Ai2TRdvI6gM](https://unsplash.com/photos/birds-eye-view-of-seashore-Ai2TRdvI6gM) | [Nattu Adnan](https://unsplash.com/@reallynattu) | [Unsplash License](https://unsplash.com/license) |
+| 02-white-balconies.webp | [Unsplash E9xieOKWu2Y](https://unsplash.com/photos/a-tall-white-building-with-balconies-and-balconies-E9xieOKWu2Y) | [Nik Demidko](https://unsplash.com/@demidroid) | [Unsplash License](https://unsplash.com/license) |
+| 03-ocean-foam.webp | [Pexels 33653859](https://www.pexels.com/photo/vibrant-ocean-waves-and-wake-patterns-33653859/) | [Engin Akyurt](https://www.pexels.com/@enginakyurt/) | [Pexels License](https://www.pexels.com/license/) |
+| 04-striped-wall.webp | [Pexels 17741596](https://www.pexels.com/photo/white-and-blue-building-facade-17741596/) | [Jan van der Wolf](https://www.pexels.com/@jan-van-der-wolf-11680885/) | [Pexels License](https://www.pexels.com/license/) |
+| 05-cherry-blossoms.webp | [Unsplash Hbhw6d0FzNU](https://unsplash.com/photos/white-and-red-cherry-blossom-flowers-in-bloom-during-daytime-Hbhw6d0FzNU) | [yamasa-n](https://unsplash.com/@heppoko_yama) | [Unsplash License](https://unsplash.com/license) |
+| 06-cherry-blossom-bokeh.webp | [Unsplash O85h02qZ24w](https://unsplash.com/photos/low-angle-of-pink-flowering-tree-O85h02qZ24w) | [Anders Jildén](https://unsplash.com/@andersjilden) | [Unsplash License](https://unsplash.com/license) |
+| 07-pastel-clouds.webp | [Unsplash 8P-uQaTd8rw](https://unsplash.com/photos/cloudy-sky-8P-uQaTd8rw) | [Rodion Kutsaiev](https://unsplash.com/@frostroomhead) | [Unsplash License](https://unsplash.com/license) |
