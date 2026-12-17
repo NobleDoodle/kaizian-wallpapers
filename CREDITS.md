@@ -240,3 +240,16 @@ Seven photographs and one painting split into five wallpapers. Each was edited f
 | 04-buttons.webp | [minimalistic/buttons.png](https://github.com/zhichaoh/catppuccin-wallpapers/blob/1023077979591cdeca76aae94e0359da1707a60e/minimalistic/buttons.png) | [elkrien](https://github.com/elkrien), added in commit [f35b2c62](https://github.com/zhichaoh/catppuccin-wallpapers/commit/f35b2c62) | [MIT](LICENSE-catppuccin-wallpapers) |
 | 05-triangle.webp | [minimalistic/catppuccin_triangle.png](https://github.com/zhichaoh/catppuccin-wallpapers/blob/1023077979591cdeca76aae94e0359da1707a60e/minimalistic/catppuccin_triangle.png) | Victor Tennekes, added in commit [9c76b6b8](https://github.com/zhichaoh/catppuccin-wallpapers/commit/9c76b6b8) | [MIT](LICENSE-catppuccin-wallpapers) |
 | 06-half-dome.webp | "[Half Dome at sunset](https://commons.wikimedia.org/wiki/File:Half_Dome_at_sunset_(52491014819).jpg)", via Wikimedia Commons; color-graded and resized | Hannes Flo from Austria | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+## flexoki-light
+
+Photographs, a 3D render and a watercolor by the people below. Each was edited for Kaizian: its tones mapped onto the Flexoki paper-to-ink ramp so the light areas match the theme's warm white, cropped to 16:9, and resized to 3840×2160 (`02-vuoristoa` was upscaled from 3022 px wide). In `01-blue-fibers` and `03-serum-leaves` the fibers and the serum are recolored to the blue accent with a color mask.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-blue-fibers.webp | [Unsplash pNEdZPoMfko](https://unsplash.com/photos/white-speckled-background-with-scattered-blue-elements-pNEdZPoMfko) | [Alexander Nedviga](https://unsplash.com/@sanches812) | [Unsplash License](https://unsplash.com/license) |
+| 02-vuoristoa.webp | [*Vuoristoa*](https://unsplash.com/photos/watercolor-painting-of-misty-blue-mountains-VB-okEwpbBk), watercolor, undated, Järvenpää Art Museum, Finland; via [Europeana](https://unsplash.com/@europeana) | Eero Järnefelt | Public domain (CC0) |
+| 03-serum-leaves.webp | [Unsplash Z7u2bpbE65Q](https://unsplash.com/photos/skincare-products-with-green-leaves-on-a-beige-surface-Z7u2bpbE65Q) | [ibnu ihza](https://unsplash.com/@mahendra_10) | [Unsplash License](https://unsplash.com/license) |
+| 04-sand-flecks.webp | [Unsplash 1CumIBNvLzw](https://unsplash.com/photos/sand-dunes-with-scattered-dark-debris-1CumIBNvLzw) | [Kristaps Ungurs](https://unsplash.com/@kristapsungurs) | [Unsplash License](https://unsplash.com/license) |
+| 05-handwritten-recipe.webp | [Pexels 99562](https://www.pexels.com/photo/white-ruled-paper-99562/) | [Pixabay](https://www.pexels.com/@pixabay/) | [Pexels License](https://www.pexels.com/license/) |
+| 06-cream-waves.webp | [Unsplash UxIcLVdMBFA](https://unsplash.com/photos/a-close-up-of-an-abstract-white-background-UxIcLVdMBFA) (3D render) | [Salvus](https://unsplash.com/@salvuscg) | [Unsplash License](https://unsplash.com/license) |
