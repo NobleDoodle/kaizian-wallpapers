@@ -284,3 +284,16 @@ Photographs by the people below. `01`–`05` were edited for Kaizian: color-adju
 | 05-cherry-blossoms.webp | [Unsplash Hbhw6d0FzNU](https://unsplash.com/photos/white-and-red-cherry-blossom-flowers-in-bloom-during-daytime-Hbhw6d0FzNU) | [yamasa-n](https://unsplash.com/@heppoko_yama) | [Unsplash License](https://unsplash.com/license) |
 | 06-cherry-blossom-bokeh.webp | [Unsplash O85h02qZ24w](https://unsplash.com/photos/low-angle-of-pink-flowering-tree-O85h02qZ24w) | [Anders Jildén](https://unsplash.com/@andersjilden) | [Unsplash License](https://unsplash.com/license) |
 | 07-pastel-clouds.webp | [Unsplash 8P-uQaTd8rw](https://unsplash.com/photos/cloudy-sky-8P-uQaTd8rw) | [Rodion Kutsaiev](https://unsplash.com/@frostroomhead) | [Unsplash License](https://unsplash.com/license) |
+
+## nord
+
+Photographs by the people below, edited for Kaizian: converted to a single tone with a color mask that maps each image's light and dark onto the Nord palette (polar-night grays in the shadows, frost blues in the midtones, frost green in the highlights), cropped to 16:9, and resized to 3840×2160.
+
+| File | Photo | Photographer | License |
+|---|---|---|---|
+| 01-fjord.webp | [Unsplash Xmf87-EkgRA](https://unsplash.com/photos/a-large-body-of-water-surrounded-by-mountains-Xmf87-EkgRA) | [Agata Ciosek](https://unsplash.com/@agataciosek) | [Unsplash License](https://unsplash.com/license) |
+| 02-snowy-shore.webp | [Unsplash yFTIGHfdfUE](https://unsplash.com/photos/seashore-near-mountains-yFTIGHfdfUE) | [Pascal Debrunner](https://unsplash.com/@debrupas) | [Unsplash License](https://unsplash.com/license) |
+| 03-vestrahorn.webp | [Unsplash nps7M7ZLc7o](https://unsplash.com/photos/mountains-reflect-in-a-tranquil-body-of-water-nps7M7ZLc7o) | [Raul Ling](https://unsplash.com/@raulling) | [Unsplash License](https://unsplash.com/license) |
+| 04-rain-window.webp | [Unsplash TdHkY97lxsg](https://unsplash.com/photos/a-close-up-of-a-rain-covered-window-TdHkY97lxsg) | [Mourad Saadi](https://unsplash.com/@mougrapher) | [Unsplash License](https://unsplash.com/license) |
+| 05-spruce-forest.webp | [Unsplash 95iZ2UVvv0A](https://unsplash.com/photos/a-snow-covered-forest-filled-with-lots-of-trees-95iZ2UVvv0A) | [Daniil Silantev](https://unsplash.com/@betagamma) | [Unsplash License](https://unsplash.com/license) |
+| 06-starry-mountains.webp | [Pexels 376368](https://www.pexels.com/photo/person-showing-mountains-during-dawn-376368/) | [Atlantic Ambience](https://www.pexels.com/@freestockpro/) | [Pexels License](https://www.pexels.com/license/) |
