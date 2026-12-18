@@ -297,3 +297,20 @@ Photographs by the people below, edited for Kaizian: converted to a single tone 
 | 04-rain-window.webp | [Unsplash TdHkY97lxsg](https://unsplash.com/photos/a-close-up-of-a-rain-covered-window-TdHkY97lxsg) | [Mourad Saadi](https://unsplash.com/@mougrapher) | [Unsplash License](https://unsplash.com/license) |
 | 05-spruce-forest.webp | [Unsplash 95iZ2UVvv0A](https://unsplash.com/photos/a-snow-covered-forest-filled-with-lots-of-trees-95iZ2UVvv0A) | [Daniil Silantev](https://unsplash.com/@betagamma) | [Unsplash License](https://unsplash.com/license) |
 | 06-starry-mountains.webp | [Pexels 376368](https://www.pexels.com/photo/person-showing-mountains-during-dawn-376368/) | [Atlantic Ambience](https://www.pexels.com/@freestockpro/) | [Pexels License](https://www.pexels.com/license/) |
+
+## gruvbox
+
+Paintings and photographs by the people below. `01`–`05` are carried over from the earlier set, now credited and renumbered. `06`–`08` were edited for Kaizian: color-adjusted toward the Gruvbox palette (each hue moved partway toward the nearest palette color, shadows lifted slightly), cropped to 16:9, and resized to 3840×2160; `06` is upscaled.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-the-backwater.webp | [The Backwater](https://www.bonhams.com/auction/25444/lot/76/charles-william-wyllie-rba-british-1859-1923-the-backwater/) | Charles William Wyllie (d. 1923) | Public domain |
+| 02-flower-basket.webp | [Flowers in a Basket and a Vase](https://www.nga.gov/collection/art-object-page.76212.html), 1615 | Jan Brueghel the Elder | Public domain ([NGA Open Access](https://www.nga.gov/open-access-images.html), CC0) |
+| 03-village-square.webp | [The Halt at the Inn](https://www.nga.gov/collection/art-object-page.1188.html), 1645 | Isack van Ostade | Public domain ([NGA Open Access](https://www.nga.gov/open-access-images.html), CC0) |
+| 04-idyllic-procession.webp | [Wooded Landscape with Travelers](https://www.nga.gov/collection/art-object-page.222552.html), 1610 | Jan Brueghel the Elder | Public domain ([NGA Open Access](https://www.nga.gov/open-access-images.html), CC0) |
+| 05-leaves.webp | [Green Leaves](https://stocksnap.io/photo/green-leaves-GY7743ZHG4) | [Jordan Sanchez](https://unsplash.com/@jordaneil) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (StockSnap) |
+| 06-village-among-trees.webp | [A Village among Trees](https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_-_A_Village_among_Trees_-_KMS3888_-_Statens_Museum_for_Kunst.jpg), 1670s | Meindert Hobbema | Public domain (SMK Open, CC0) |
+| 07-autumn-road.webp | [Unsplash hlBDnPDpm7Q](https://unsplash.com/photos/a-dirt-road-in-the-middle-of-a-forest-hlBDnPDpm7Q) | [Sylvester Sabo](https://unsplash.com/@sylvester_s) | [Unsplash License](https://unsplash.com/license) |
+| 08-backlit-fern.webp | [Unsplash fVQ3VbJll7M](https://unsplash.com/photos/selective-focus-photography-of-green-plant-fVQ3VbJll7M) | [Natalie Wood](https://unsplash.com/@nataliewood) | [Unsplash License](https://unsplash.com/license) |
+
+Painting credit lines: `02` Collection of Mrs. Paul Mellon, National Gallery of Art, Washington, 1992.51.7 · `03` Widener Collection, National Gallery of Art, Washington, 1942.9.49 · `04` The Lee and Juliet Folger Fund, National Gallery of Art, Washington, 2020.26.1 · `06` Statens Museum for Kunst (National Gallery of Denmark), Copenhagen, KMS3888.
