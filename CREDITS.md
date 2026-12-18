@@ -314,3 +314,16 @@ Paintings and photographs by the people below. `01`–`05` are carried over from
 | 08-backlit-fern.webp | [Unsplash fVQ3VbJll7M](https://unsplash.com/photos/selective-focus-photography-of-green-plant-fVQ3VbJll7M) | [Natalie Wood](https://unsplash.com/@nataliewood) | [Unsplash License](https://unsplash.com/license) |
 
 Painting credit lines: `02` Collection of Mrs. Paul Mellon, National Gallery of Art, Washington, 1992.51.7 · `03` Widener Collection, National Gallery of Art, Washington, 1942.9.49 · `04` The Lee and Juliet Folger Fund, National Gallery of Art, Washington, 2020.26.1 · `06` Statens Museum for Kunst (National Gallery of Denmark), Copenhagen, KMS3888.
+
+## kanagawa
+
+Woodblock prints and photographs by the people below. `01` and `02` are museum scans, cropped to 16:9 and resized to 3840×2160 with no color change. `03` and `04` were edited for Kaizian: toned with a color mask onto the Kanagawa palette (navy-ink shadows to parchment highlights), cropped to 16:9, and resized to 3840×2160; both are upscaled.
+
+| File | Image | Creator | License |
+|---|---|---|---|
+| 01-fine-wind-clear-morning.webp | [Fine Wind, Clear Morning](<https://commons.wikimedia.org/wiki/File:Fine_Wind,_Clear_Morning_by_Hokusai_(Shimane_Art_Museum).jpg>), c. 1831–33 | Katsushika Hokusai | Public domain |
+| 02-great-wave.webp | [Under the Wave off Kanagawa (The Great Wave)](https://www.metmuseum.org/art/collection/search/45434), c. 1830–32 | Katsushika Hokusai | Public domain ([Met Open Access](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access), CC0) |
+| 03-fuji-night.webp | [Unsplash u27Rrbs9Dwc](https://unsplash.com/photos/mount-fuji-at-night-in-japan-u27Rrbs9Dwc) | [Clay Banks](https://unsplash.com/@claybanks) | [Unsplash License](https://unsplash.com/license) |
+| 04-ink-wave.webp | [Pexels 6967023](https://www.pexels.com/photo/grayscale-photo-of-an-abstract-painting-6967023/) | [Fabio Perroni](https://www.pexels.com/@fabio-perroni-12897749/) | [Pexels License](https://www.pexels.com/license/) |
+
+Print credit lines: `01` Shimane Art Museum, Matsue, from *Thirty-six Views of Mount Fuji* · `02` The Metropolitan Museum of Art, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929, JP1847.
